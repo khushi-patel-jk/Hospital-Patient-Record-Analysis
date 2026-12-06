@@ -66,11 +66,6 @@ The following statistical measures were used:
 4. Reduce avoidable readmissions.
 5. Improve patient experience and satisfaction.
 
-## 📁 Project Files
-
-- [Excel Workbook](hospital_data_analysis_18_20.xlsx)
-- [Project Report (PDF)](Hospital%20Patient%20Record%20Analysis.pdf)
-
 ## Data Sourde : https://www.kaggle.com/datasets/blueblushed/hospital-dataset-for-practice
 
 ## 👩‍💻 Project Contributors
